@@ -234,10 +234,90 @@ body {
     color: white !important;
 }
 
+/* Global Font Weight Constraints */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600 !important;
+}
+p {
+    font-weight: 450 !important;
+}
+strong, b {
+    font-weight: 600 !important;
+}
+
+/* Standardized Buttons & Branding Classes */
+.btn-primary {
+    background: linear-gradient(135deg, #06b6d4, #8b5cf6) !important;
+    color: #ffffff !important;
+    border: none !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+.btn-primary:hover {
+    box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.4) !important;
+    transform: translateY(-1px) !important;
+    opacity: 0.95 !important;
+}
+.btn-primary * {
+    color: #ffffff !important;
+}
+
+.btn-secondary {
+    background: rgba(6, 182, 212, 0.05) !important;
+    color: #06b6d4 !important;
+    border: 1px solid rgba(6, 182, 212, 0.3) !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+.btn-secondary:hover {
+    background: #06b6d4 !important;
+    color: #ffffff !important;
+    border-color: #06b6d4 !important;
+    box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3) !important;
+}
+.btn-secondary * {
+    color: inherit !important;
+}
+
+.btn-brand-gradient {
+    background: linear-gradient(135deg, #06b6d4, #8b5cf6) !important;
+    color: #ffffff !important;
+    border: none !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+.btn-brand-gradient:hover {
+    box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3) !important;
+    opacity: 0.95 !important;
+}
+.btn-brand-gradient * {
+    color: #ffffff !important;
+}
+
+/* Light Mode Overrides for Buttons & Accessibility */
+.light-mode .btn-primary,
+.light-mode .btn-brand-gradient,
+.light-mode .btn-primary *,
+.light-mode .btn-brand-gradient * {
+    color: #ffffff !important;
+}
+.light-mode .btn-secondary {
+    background: rgba(6, 182, 212, 0.08) !important;
+    color: #0891b2 !important;
+    border-color: rgba(8, 145, 178, 0.4) !important;
+}
+.light-mode .btn-secondary:hover {
+    background: #0891b2 !important;
+    color: #ffffff !important;
+    border-color: #0891b2 !important;
+}
+.light-mode .btn-secondary * {
+    color: inherit !important;
+}
 
 /* Custom Prose */
-.prose h3 { color: white; font-weight: 800; }
-.prose p { margin-bottom: 1.5rem; }
+.prose h3 { color: white; font-weight: 600; }
+.prose p { margin-bottom: 1.5rem; font-weight: 450; }
 .prose ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 1.5rem; }
 .prose li { margin-bottom: 0.5rem; }
 
@@ -300,14 +380,126 @@ body {
         text-align: unset !important;
     }
 
-    /* ── Navbar flex rows restore proper layout ── */
-    nav .flex { justify-content: unset; }
-    nav .flex.items-center { justify-content: unset; }
-    nav .flex.items-center.justify-between { justify-content: space-between; }
-
     /* ── Mobile menu links stay left-aligned ── */
     #mobile-menu a,
     #mobile-menu button {
         text-align: left !important;
     }
+}
+
+/* Trust Logo Hover Contrast Fixes */
+.trust-logo-text {
+    transition: color 0.3s ease !important;
+}
+.group:hover .trust-logo-text {
+    color: #ffffff !important;
+}
+.light-mode .group:hover .trust-logo-text {
+    color: #0f172a !important;
+}
+
+/* Service CTA Buttons */
+.btn-cta-cyan {
+    background: rgba(6, 182, 212, 0.05) !important;
+    color: #06b6d4 !important;
+    border: 1px solid rgba(6, 182, 212, 0.3) !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+.btn-cta-cyan:hover {
+    background: #06b6d4 !important;
+    color: #ffffff !important;
+    border-color: #06b6d4 !important;
+    box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3) !important;
+}
+.btn-cta-cyan * { color: inherit !important; }
+
+.btn-cta-violet {
+    background: rgba(139, 92, 246, 0.05) !important;
+    color: #8b5cf6 !important;
+    border: 1px solid rgba(139, 92, 246, 0.3) !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+.btn-cta-violet:hover {
+    background: #8b5cf6 !important;
+    color: #ffffff !important;
+    border-color: #8b5cf6 !important;
+    box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.3) !important;
+}
+.btn-cta-violet * { color: inherit !important; }
+
+.btn-cta-emerald {
+    background: rgba(16, 185, 129, 0.05) !important;
+    color: #10b981 !important;
+    border: 1px solid rgba(16, 185, 129, 0.3) !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+.btn-cta-emerald:hover {
+    background: #10b981 !important;
+    color: #ffffff !important;
+    border-color: #10b981 !important;
+    box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.3) !important;
+}
+.btn-cta-emerald * { color: inherit !important; }
+
+.btn-cta-rose {
+    background: rgba(244, 63, 94, 0.05) !important;
+    color: #f43f5e !important;
+    border: 1px solid rgba(244, 63, 94, 0.3) !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+.btn-cta-rose:hover {
+    background: #f43f5e !important;
+    color: #ffffff !important;
+    border-color: #f43f5e !important;
+    box-shadow: 0 10px 25px -5px rgba(244, 63, 94, 0.3) !important;
+}
+.btn-cta-rose * { color: inherit !important; }
+
+/* Light Mode Overrides for Service CTA Buttons */
+.light-mode .btn-cta-cyan {
+    background: rgba(6, 182, 212, 0.08) !important;
+    color: #0891b2 !important;
+    border-color: rgba(8, 145, 178, 0.4) !important;
+}
+.light-mode .btn-cta-cyan:hover {
+    background: #0891b2 !important;
+    color: #ffffff !important;
+    border-color: #0891b2 !important;
+}
+
+.light-mode .btn-cta-violet {
+    background: rgba(139, 92, 246, 0.08) !important;
+    color: #6d28d9 !important;
+    border-color: rgba(109, 40, 217, 0.4) !important;
+}
+.light-mode .btn-cta-violet:hover {
+    background: #6d28d9 !important;
+    color: #ffffff !important;
+    border-color: #6d28d9 !important;
+}
+
+.light-mode .btn-cta-emerald {
+    background: rgba(16, 185, 129, 0.08) !important;
+    color: #059669 !important;
+    border-color: rgba(5, 150, 105, 0.4) !important;
+}
+.light-mode .btn-cta-emerald:hover {
+    background: #059669 !important;
+    color: #ffffff !important;
+    border-color: #059669 !important;
+}
+
+.light-mode .btn-cta-rose {
+    background: rgba(244, 63, 94, 0.08) !important;
+    color: #e11d48 !important;
+    border-color: rgba(225, 29, 72, 0.4) !important;
+}
+.light-mode .btn-cta-rose:hover {
+    background: #e11d48 !important;
+    color: #ffffff !important;
+    border-color: #e11d48 !important;
 }

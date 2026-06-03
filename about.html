@@ -9,7 +9,7 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
     
     <!-- Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -28,6 +28,17 @@
                         'accent-violet': '#8b5cf6',
                         'accent-emerald': '#10b981',
                         'accent-rose': '#f43f5e',
+                    },
+                    fontWeight: {
+                        thin: '100',
+                        extralight: '200',
+                        light: '300',
+                        normal: '400',
+                        medium: '500',
+                        semibold: '600',
+                        bold: '600',
+                        extrabold: '600',
+                        black: '600',
                     }
                 }
             }
@@ -53,7 +64,7 @@
                     <!-- Logo -->
                     <a href="index.html" class="flex-shrink-0 flex items-center gap-3 cursor-pointer group">
                         <div
-                            class="w-12 h-12 rounded-xl bg-gradient-to-br from-accent-cyan to-accent-violet flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-500 shadow-lg shadow-accent-cyan/30">
+                            class="w-12 h-12 rounded-xl btn-brand-gradient flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-500 shadow-lg shadow-accent-cyan/30">
                             <i data-lucide="code-2" class="w-7 h-7 text-white"></i>
                         </div>
                         <span class="font-bold text-2xl tracking-tight text-white">
@@ -62,7 +73,7 @@
                     </a>
 
                     <!-- Desktop Menu -->
-                    <div class="hidden xl:flex items-center space-x-1">
+                    <div class="hidden xl:flex items-center gap-1">
                         <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home</a>
                         <a href="home2.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home 2</a>
                         <a href="about.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-accent-cyan transition-all">About</a>
@@ -80,22 +91,22 @@
                         <div class="hidden xl:flex items-center gap-2">
                             <button onclick="toggleDarkMode()" class="p-2 rounded-lg hover:bg-white/5 transition-colors"
                                 aria-label="Toggle Theme">
-                                <i data-lucide="moon" class="w-5 h-5 text-gray-300" id="dark-icon"></i>
+                                <i data-lucide="moon" class="w-5 h-5 text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan" id="dark-icon"></i>
                             </button>
                             <button onclick="toggleRTL()"
                                 class="p-2 rounded-lg hover:bg-white/5 transition-colors"
                                 aria-label="Toggle RTL">
-                                <i data-lucide="align-right" class="w-5 h-5 text-gray-300"></i>
+                                <i data-lucide="arrow-right-left" class="w-5 h-5 text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan"></i>
                             </button>
                             <a href="login.html"
-                                class="p-2 rounded-lg hover:bg-white/5 transition-colors text-gray-300 hover:text-accent-cyan"
+                                class="p-2 rounded-lg hover:bg-white/5 transition-colors text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan"
                                 title="Sign In">
                                 <i data-lucide="user" class="w-5 h-5"></i>
                             </a>
                             <a href="dashboard.html"
-                                class="p-2.5 rounded-lg bg-gradient-to-br from-accent-cyan to-accent-violet text-white hover:shadow-lg hover:shadow-accent-cyan/30 transition-all transform hover:-translate-y-0.5"
+                                class="p-2.5 rounded-lg btn-brand-gradient text-white hover:shadow-lg hover:shadow-accent-cyan/30 transition-all transform hover:-translate-y-0.5"
                                 title="Dashboard">
-                                <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+                                <i data-lucide="layout-dashboard" class="w-5 h-5 text-white"></i>
                             </a>
                         </div>
                         <!-- Hamburger: mobile/tablet only -->
@@ -135,14 +146,14 @@
                             <span>Theme</span>
                         </button>
                         <button onclick="toggleRTL()" class="flex items-center gap-3 flex-1 px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all" aria-label="Toggle RTL">
-                            <i data-lucide="align-right" class="w-5 h-5 flex-shrink-0"></i>
+                            <i data-lucide="arrow-right-left" class="w-5 h-5 flex-shrink-0"></i>
                             <span>RTL</span>
                         </button>
                     </div>
                     <a href="login.html"
-                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-medium text-accent-cyan border border-accent-cyan/30">Sign In</a>
+                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-medium btn-secondary">Sign In</a>
                     <a href="dashboard.html"
-                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-semibold text-white bg-gradient-to-r from-accent-cyan to-accent-violet">Dashboard</a>
+                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-semibold text-white btn-primary">Dashboard</a>
                 </div>
             </div>
         </div>
@@ -158,8 +169,8 @@
                 <div class="grid lg:grid-cols-2 gap-16 items-center">
                     <div class="space-y-8">
                         <span class="inline-block px-4 py-1 rounded-full bg-accent-cyan/10 text-accent-cyan text-xs font-bold uppercase tracking-widest">Architecting Innovation</span>
-                        <h1 class="text-5xl sm:text-7xl font-black tracking-tight leading-none">THE <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-cyan to-accent-violet">ENGINEERS</span> OF EXPERIENCE</h1>
-                        <p class="text-gray-400 text-xl leading-relaxed max-w-xl">We don't just write code; we build the tools that empower the world's most innovative developers. Our mission is to bridge the gap between imagination and implementation.</p>
+                        <h1 class="text-5xl sm:text-7xl font-black tracking-tight leading-none">THE <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-cyan to-accent-violet">ENGINEER</span> OF EXPERIENCE</h1>
+                        <p class="text-gray-400 text-xl leading-relaxed max-w-xl">I don't just write code; I build the tools that empower the world's most innovative developers. My mission is to bridge the gap between imagination and implementation.</p>
                         <div class="flex flex-wrap gap-6 pt-4">
                             <div class="flex items-center gap-3">
                                 <div class="w-12 h-12 rounded-xl glass flex items-center justify-center text-accent-cyan"><i data-lucide="zap" class="w-6 h-6"></i></div>
@@ -224,8 +235,8 @@
         <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row gap-20">
                 <div class="lg:w-1/3 space-y-8">
-                    <h2 class="text-4xl sm:text-5xl font-black leading-tight">CORE <span class="text-accent-cyan">VALUES</span> DRIVING OUR CODE</h2>
-                    <p class="text-gray-400 leading-relaxed text-lg">We believe that the best software is built on a foundation of unyielding principles and radical transparency.</p>
+                    <h2 class="text-4xl sm:text-5xl font-black leading-tight">CORE <span class="text-accent-cyan">VALUES</span> DRIVING MY CODE</h2>
+                    <p class="text-gray-400 leading-relaxed text-lg">I believe that the best software is built on a foundation of unyielding principles and radical transparency.</p>
                     <div class="space-y-4">
                         <div class="flex items-center gap-4 text-white font-bold"><i data-lucide="check-circle-2" class="text-accent-cyan"></i> 100% Type Safety</div>
                         <div class="flex items-center gap-4 text-white font-bold"><i data-lucide="check-circle-2" class="text-accent-cyan"></i> Zero-Dependency Core</div>
@@ -236,22 +247,82 @@
                     <div class="glass p-10 rounded-[2.5rem] border border-white/5 relative overflow-hidden group">
                         <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity"><i data-lucide="cpu" class="w-24 h-24"></i></div>
                         <h3 class="text-2xl font-black mb-4">Performance First</h3>
-                        <p class="text-gray-400">Our extensions are optimized for speed. We minimize main thread blocking to ensure zero editor lag.</p>
+                        <p class="text-gray-400">My extensions are optimized for speed. I minimize main thread blocking to ensure zero editor lag.</p>
                     </div>
                     <div class="glass p-10 rounded-[2.5rem] border border-white/5 relative overflow-hidden group">
                         <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity"><i data-lucide="layers" class="w-24 h-24"></i></div>
                         <h3 class="text-2xl font-black mb-4">Deep Integration</h3>
-                        <p class="text-gray-400">We leverage internal APIs to provide native-feeling experiences that are impossible with basic plugins.</p>
+                        <p class="text-gray-400">I leverage internal APIs to provide native-feeling experiences that are impossible with basic plugins.</p>
                     </div>
                     <div class="glass p-10 rounded-[2.5rem] border border-white/5 relative overflow-hidden group">
                         <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity"><i data-lucide="eye" class="w-24 h-24"></i></div>
                         <h3 class="text-2xl font-black mb-4">Visual Precision</h3>
-                        <p class="text-gray-400">Every pixel in our webviews is considered. We build responsive, accessible, and stunning UIs.</p>
+                        <p class="text-gray-400">Every pixel in my webviews is considered. I build responsive, accessible, and stunning UIs.</p>
                     </div>
                     <div class="glass p-10 rounded-[2.5rem] border border-white/5 relative overflow-hidden group">
                         <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity"><i data-lucide="users" class="w-24 h-24"></i></div>
                         <h3 class="text-2xl font-black mb-4">Developer Centric</h3>
-                        <p class="text-gray-400">Built by developers, for developers. We understand the pain points of modern workflows.</p>
+                        <p class="text-gray-400">Built by a developer, for developers. I understand the pain points of modern workflows.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Skills & Expertise Grid (High Density) -->
+        <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-white/5">
+            <div class="text-center mb-16">
+                <span class="text-accent-cyan font-mono text-sm uppercase tracking-widest block mb-4">// Technical Arsenal</span>
+                <h2 class="text-3xl sm:text-5xl font-black mb-4 text-white">SKILLS & <span class="text-accent-cyan">EXPERTISE</span></h2>
+                <div class="w-24 h-1 bg-accent-cyan mx-auto rounded-full mb-8"></div>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">A specialized toolkit refined over years of deep IDE engineering and language server implementation.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Card 1: Professional Skills -->
+                <div class="glass p-8 rounded-[2.5rem] border border-white/5 flex flex-col justify-between align-left">
+                    <div>
+                        <div class="w-12 h-12 bg-accent-cyan/10 rounded-xl flex items-center justify-center text-accent-cyan mb-6">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-black mb-4">Core Skills</h3>
+                        <ul class="space-y-3 text-gray-400 text-sm">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-cyan"></i> VSCode Extension API Architecture</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-cyan"></i> Custom Webview UX/UI Design</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-cyan"></i> AST Parsing & Semantic Indexing</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-cyan"></i> Performance Profiling & Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2: Technologies Used -->
+                <div class="glass p-8 rounded-[2.5rem] border border-white/5 flex flex-col justify-between align-left">
+                    <div>
+                        <div class="w-12 h-12 bg-accent-violet/10 rounded-xl flex items-center justify-center text-accent-violet mb-6">
+                            <i data-lucide="cpu" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-black mb-4">Technologies</h3>
+                        <ul class="space-y-3 text-gray-400 text-sm">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-violet"></i> TypeScript / JavaScript (ESNext)</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-violet"></i> Rust / Go (for high-speed LSPs)</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-violet"></i> WebAssembly (WASM) Integration</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-violet"></i> Node.js & Electron Internals</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3: Technical Expertise & Completed Work -->
+                <div class="glass p-8 rounded-[2.5rem] border border-white/5 flex flex-col justify-between align-left">
+                    <div>
+                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6">
+                            <i data-lucide="git-branch" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-black mb-4">Expertise in Action</h3>
+                        <ul class="space-y-3 text-gray-400 text-sm">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-emerald"></i> <strong>LSP & DAP Implementation</strong>: Built multi-threaded indexing engines.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-emerald"></i> <strong>Telemetry Dashboards</strong>: Designed GPU sidebar displays.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-emerald"></i> <strong>IPC Webview Bridging</strong>: Engineered low-latency MessagePorts.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accent-emerald"></i> <strong>Hardened Marketplace Audits</strong>: Remediated CVE templates.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -261,31 +332,31 @@
         <section class="py-24 bg-white/5">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-12">
-                    <h2 class="text-2xl font-bold tracking-widest uppercase text-accent-cyan">Our Global Footprint</h2>
+                    <h2 class="text-2xl font-bold tracking-widest uppercase text-accent-cyan">My Development Workstation</h2>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
                     <div class="relative group overflow-hidden rounded-3xl border border-white/10 shadow-2xl">
                         <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=800" class="w-full h-[300px] object-cover grayscale hover:grayscale-0 transition-all duration-700" alt="Studio 1">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
-                            <span class="text-keep-white font-bold tracking-widest uppercase text-xs">Innovation Hub</span>
+                            <span class="text-keep-white font-bold tracking-widest uppercase text-xs">Primary Workspace</span>
                         </div>
                     </div>
                     <div class="relative group overflow-hidden rounded-3xl border border-white/10 shadow-2xl">
                         <img src="https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&q=80&w=800" class="w-full h-[300px] object-cover grayscale hover:grayscale-0 transition-all duration-700" alt="Studio 2">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
-                            <span class="text-keep-white font-bold tracking-widest uppercase text-xs">Collaboration Space</span>
+                            <span class="text-keep-white font-bold tracking-widest uppercase text-xs">Design & Testing Desk</span>
                         </div>
                     </div>
                     <div class="relative group overflow-hidden rounded-3xl border border-white/10 shadow-2xl">
                         <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800" class="w-full h-[300px] object-cover grayscale hover:grayscale-0 transition-all duration-700" alt="Studio 3">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
-                            <span class="text-keep-white font-bold tracking-widest uppercase text-xs">Global HQ</span>
+                            <span class="text-keep-white font-bold tracking-widest uppercase text-xs">Main Development Rig</span>
                         </div>
                     </div>
                     <div class="relative group overflow-hidden rounded-3xl border border-white/10 shadow-2xl">
                         <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=800" class="w-full h-[300px] object-cover grayscale hover:grayscale-0 transition-all duration-700" alt="Studio 4">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-bg/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
-                            <span class="text-keep-white font-bold tracking-widest uppercase text-xs">Research Center</span>
+                            <span class="text-keep-white font-bold tracking-widest uppercase text-xs">Reference Library</span>
                         </div>
                     </div>
                 </div>
@@ -301,8 +372,8 @@
                 <h2 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight italic text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">"Simplicity is the ultimate sophistication. Every line of code should make complex tasks feel effortless."</h2>
                 <div class="w-24 h-1 bg-accent-violet mx-auto rounded-full"></div>
                 <div class="space-y-4">
-                    <h5 class="text-xl font-bold">The Engineering Collective</h5>
-                    <p class="text-gray-500 uppercase tracking-widest text-sm">VSCode Dev Leadership</p>
+                    <h5 class="text-xl font-bold">Freelance VSCode Developer</h5>
+                    <p class="text-gray-500 uppercase tracking-widest text-sm">Specialist Developer</p>
                 </div>
             </div>
         </section>
@@ -322,7 +393,7 @@
                     <div>
                         <a href="index.html" class="flex items-center justify-start gap-3 mb-6 group">
                             <div
-                                class="w-12 h-12 rounded-xl bg-gradient-to-br from-accent-cyan to-accent-violet flex items-center justify-center shadow-lg shadow-accent-cyan/20 group-hover:rotate-12 transition-transform duration-500">
+                                class="w-12 h-12 rounded-xl btn-brand-gradient flex items-center justify-center shadow-lg shadow-accent-cyan/20 group-hover:rotate-12 transition-transform duration-500">
                                 <i data-lucide="code-2" class="w-7 h-7 text-white"></i>
                             </div>
                             <span class="font-bold text-2xl tracking-tight">VSCode<span
@@ -427,7 +498,7 @@
                                 <i data-lucide="mail" class="w-5 h-5"></i>
                             </div>
                             <div class="text-left">
-                                <div class="text-xs text-gray-500 uppercase font-bold">Email Us</div>
+                                <div class="text-xs text-gray-500 uppercase font-bold">Email Me</div>
                                 <div class="text-gray-300 group-hover:text-accent-emerald transition-colors">
                                     hello@vscodedev.com</div>
                             </div>

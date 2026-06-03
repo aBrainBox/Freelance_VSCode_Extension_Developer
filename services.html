@@ -1,18 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services | VSCode Dev</title>
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
     <!-- Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
-    
+
     <!-- UI Framework -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -27,18 +28,31 @@
                         'accent-violet': '#8b5cf6',
                         'accent-emerald': '#10b981',
                         'accent-rose': '#f43f5e',
+                    },
+                    fontWeight: {
+                        thin: '100',
+                        extralight: '200',
+                        light: '300',
+                        normal: '400',
+                        medium: '500',
+                        semibold: '600',
+                        bold: '600',
+                        extrabold: '600',
+                        black: '600',
                     }
                 }
             }
         }
     </script>
-    
+
     <!-- Custom Styles -->
     <link rel="stylesheet" href="style.css">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%2306b6d4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m18 16 4-4-4-4'/><path d='m6 8-4 4 4 4'/><path d='m14.5 4-5 16'/></svg>">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%2306b6d4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m18 16 4-4-4-4'/><path d='m6 8-4 4 4 4'/><path d='m14.5 4-5 16'/></svg>">
 </head>
+
 <body class="bg-dark-bg text-gray-100 font-sans antialiased overflow-x-hidden">
     <!-- Global Animation Background (Removed) -->
 
@@ -51,7 +65,7 @@
                     <!-- Logo -->
                     <a href="index.html" class="flex-shrink-0 flex items-center gap-3 cursor-pointer group">
                         <div
-                            class="w-12 h-12 rounded-xl bg-gradient-to-br from-accent-cyan to-accent-violet flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-500 shadow-lg shadow-accent-cyan/30">
+                            class="w-12 h-12 rounded-xl btn-brand-gradient flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-500 shadow-lg shadow-accent-cyan/30">
                             <i data-lucide="code-2" class="w-7 h-7 text-white"></i>
                         </div>
                         <span class="font-bold text-2xl tracking-tight text-white">
@@ -61,15 +75,24 @@
 
                     <!-- Desktop Menu -->
                     <!-- Desktop Menu -->
-                    <div class="hidden xl:flex items-center space-x-1">
-                        <a href="index.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home</a>
-                        <a href="home2.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home 2</a>
-                        <a href="about.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">About</a>
-                        <a href="services.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-accent-cyan transition-all">Services</a>
-                        <a href="extensions.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Extensions</a>
-                        <a href="case-studies.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Studies</a>
-                        <a href="pricing.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Pricing</a>
-                        <a href="contact.html" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Contact</a>
+                    <div class="hidden xl:flex items-center gap-1">
+                        <a href="index.html"
+                            class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home</a>
+                        <a href="home2.html"
+                            class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home
+                            2</a>
+                        <a href="about.html"
+                            class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">About</a>
+                        <a href="services.html"
+                            class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-accent-cyan transition-all">Services</a>
+                        <a href="extensions.html"
+                            class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Extensions</a>
+                        <a href="case-studies.html"
+                            class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Studies</a>
+                        <a href="pricing.html"
+                            class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Pricing</a>
+                        <a href="contact.html"
+                            class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Contact</a>
                     </div>
 
 
@@ -79,22 +102,24 @@
                         <div class="hidden xl:flex items-center gap-2">
                             <button onclick="toggleDarkMode()" class="p-2 rounded-lg hover:bg-white/5 transition-colors"
                                 aria-label="Toggle Theme">
-                                <i data-lucide="moon" class="w-5 h-5 text-gray-300" id="dark-icon"></i>
+                                <i data-lucide="moon"
+                                    class="w-5 h-5 text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan"
+                                    id="dark-icon"></i>
                             </button>
-                            <button onclick="toggleRTL()"
-                                class="p-2 rounded-lg hover:bg-white/5 transition-colors"
+                            <button onclick="toggleRTL()" class="p-2 rounded-lg hover:bg-white/5 transition-colors"
                                 aria-label="Toggle RTL">
-                                <i data-lucide="align-right" class="w-5 h-5 text-gray-300"></i>
+                                <i data-lucide="arrow-right-left"
+                                    class="w-5 h-5 text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan"></i>
                             </button>
                             <a href="login.html"
-                                class="p-2 rounded-lg hover:bg-white/5 transition-colors text-gray-300 hover:text-accent-cyan"
+                                class="p-2 rounded-lg hover:bg-white/5 transition-colors text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan"
                                 title="Sign In">
                                 <i data-lucide="user" class="w-5 h-5"></i>
                             </a>
                             <a href="dashboard.html"
-                                class="p-2.5 rounded-lg bg-gradient-to-br from-accent-cyan to-accent-violet text-white hover:shadow-lg hover:shadow-accent-cyan/30 transition-all transform hover:-translate-y-0.5"
+                                class="p-2.5 rounded-lg btn-brand-gradient text-white hover:shadow-lg hover:shadow-accent-cyan/30 transition-all transform hover:-translate-y-0.5"
                                 title="Dashboard">
-                                <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+                                <i data-lucide="layout-dashboard" class="w-5 h-5 text-white"></i>
                             </a>
                         </div>
                         <!-- Hamburger: mobile/tablet only -->
@@ -113,7 +138,8 @@
                 <a href="index.html"
                     class="block w-full text-left px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home</a>
                 <a href="home2.html"
-                    class="block w-full text-left px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home 2</a>
+                    class="block w-full text-left px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">Home
+                    2</a>
                 <a href="about.html"
                     class="block w-full text-left px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all">About</a>
                 <a href="services.html"
@@ -129,19 +155,23 @@
                 <div class="pt-4 border-t border-white/10 flex flex-col gap-2">
                     <!-- Mobile: Theme & RTL toggles -->
                     <div class="flex items-center gap-2 pb-2">
-                        <button onclick="toggleDarkMode()" class="flex items-center gap-3 flex-1 px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all" aria-label="Toggle Theme">
+                        <button onclick="toggleDarkMode()"
+                            class="flex items-center gap-3 flex-1 px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all"
+                            aria-label="Toggle Theme">
                             <i id="dark-icon" data-lucide="moon" class="w-5 h-5 flex-shrink-0"></i>
                             <span>Theme</span>
                         </button>
-                        <button onclick="toggleRTL()" class="flex items-center gap-3 flex-1 px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all" aria-label="Toggle RTL">
-                            <i data-lucide="align-right" class="w-5 h-5 flex-shrink-0"></i>
+                        <button onclick="toggleRTL()"
+                            class="flex items-center gap-3 flex-1 px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all"
+                            aria-label="Toggle RTL">
+                            <i data-lucide="arrow-right-left" class="w-5 h-5 flex-shrink-0"></i>
                             <span>RTL</span>
                         </button>
                     </div>
                     <a href="login.html"
-                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-medium text-accent-cyan border border-accent-cyan/30">Sign In</a>
+                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-medium btn-secondary">Sign In</a>
                     <a href="dashboard.html"
-                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-semibold text-white bg-gradient-to-r from-accent-cyan to-accent-violet">Dashboard</a>
+                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-semibold text-white btn-primary">Dashboard</a>
                 </div>
             </div>
         </div>
@@ -149,14 +179,20 @@
 
     <!-- Main Container -->
     <main id="app-container" class="min-h-screen pt-20 sm:pt-24">
-        
+
         <!-- Section 1: Hero -->
         <section class="relative py-24 overflow-hidden">
-            <div class="absolute inset-0 bg-gradient-to-br from-accent-cyan/10 via-transparent to-accent-violet/5"></div>
+            <div class="absolute inset-0 bg-gradient-to-br from-accent-cyan/10 via-transparent to-accent-violet/5">
+            </div>
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-                <span class="inline-block px-4 py-1 rounded-full bg-accent-cyan/10 text-accent-cyan text-xs font-bold uppercase tracking-widest mb-6">Expertise & Solutions</span>
-                <h1 class="text-6xl sm:text-8xl font-black mb-8 tracking-tighter leading-none">ELITE <span class="text-accent-cyan">TOOLING</span></h1>
-                <p class="text-gray-400 text-xl max-w-3xl mx-auto leading-relaxed">We deliver high-performance VSCode extensions, language servers, and developer experience consulting for teams that demand excellence.</p>
+                <span
+                    class="inline-block px-4 py-1 rounded-full bg-accent-cyan/10 text-accent-cyan text-xs font-bold uppercase tracking-widest mb-6">Expertise
+                    & Solutions</span>
+                <h1 class="text-6xl sm:text-8xl font-black mb-8 tracking-tighter leading-none">ELITE <span
+                        class="text-accent-cyan">TOOLING</span></h1>
+                <p class="text-gray-400 text-xl max-w-3xl mx-auto leading-relaxed">I deliver high-performance VSCode
+                    extensions, language servers, and developer experience consulting for teams that demand excellence.
+                </p>
             </div>
         </section>
 
@@ -164,63 +200,111 @@
         <section class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <!-- LSP -->
-                <div class="glass rounded-[2.5rem] border border-white/5 hover:border-accent-cyan/30 transition-all group relative overflow-hidden h-full flex flex-col">
+                <div
+                    class="glass rounded-[2.5rem] border border-white/5 hover:border-accent-cyan/30 transition-all group relative overflow-hidden h-full flex flex-col">
                     <div class="h-48 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="LSP Mastery">
+                        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&q=80&w=800"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            alt="LSP Mastery">
                     </div>
                     <div class="p-10 flex-1 flex flex-col text-center lg:text-left items-center lg:items-start">
                         <h3 class="text-2xl font-bold mb-4">LSP Mastery</h3>
-                        <p class="text-gray-400 text-base mb-6">Full implementation of the Language Server Protocol for custom languages, featuring diagnostics, hover info, and refactoring.</p>
-                        <ul class="text-sm space-y-3 text-gray-500 mt-auto text-left">
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-cyan"></i> Real-time Parsing</li>
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-cyan"></i> Semantic Tokens</li>
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-cyan"></i> Symbol Navigation</li>
+                        <p class="text-gray-400 text-base mb-6">Full implementation of the Language Server Protocol for
+                            custom languages, featuring diagnostics, hover info, and refactoring.</p>
+                        <ul class="text-sm space-y-3 text-gray-500 mt-auto text-left w-full mb-6">
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-cyan"></i> Real-time Parsing</li>
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-cyan"></i> Semantic Tokens</li>
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-cyan"></i> Symbol Navigation</li>
                         </ul>
+                        <a href="contact.html?service=lsp"
+                            class="btn-cta-cyan w-full py-3 rounded-2xl flex items-center justify-center gap-2 text-sm font-semibold transition-all">
+                            Book LSP Integration
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
                     </div>
                 </div>
                 <!-- DAP -->
-                <div class="glass rounded-[2.5rem] border border-white/5 hover:border-accent-violet/30 transition-all group relative overflow-hidden h-full flex flex-col">
+                <div
+                    class="glass rounded-[2.5rem] border border-white/5 hover:border-accent-violet/30 transition-all group relative overflow-hidden h-full flex flex-col">
                     <div class="h-48 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Debug Adapters">
+                        <img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?auto=format&fit=crop&q=80&w=800"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            alt="Debug Adapters">
                     </div>
                     <div class="p-10 flex-1 flex flex-col text-center lg:text-left items-center lg:items-start">
                         <h3 class="text-2xl font-bold mb-4">Debug Adapters</h3>
-                        <p class="text-gray-400 text-base mb-6">Building robust DAP implementations to allow seamless debugging of custom runtimes directly within the VSCode interface.</p>
-                        <ul class="text-sm space-y-3 text-gray-500 mt-auto text-left">
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-violet"></i> Variable Inspection</li>
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-violet"></i> Call Stack Mapping</li>
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-violet"></i> Breakpoint Logic</li>
+                        <p class="text-gray-400 text-base mb-6">Building robust DAP implementations to allow seamless
+                            debugging of custom runtimes directly within the VSCode interface.</p>
+                        <ul class="text-sm space-y-3 text-gray-500 mt-auto text-left w-full mb-6">
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-violet"></i> Variable Inspection</li>
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-violet"></i> Call Stack Mapping</li>
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-violet"></i> Breakpoint Logic</li>
                         </ul>
+                        <a href="contact.html?service=dap"
+                            class="btn-cta-violet w-full py-3 rounded-2xl flex items-center justify-center gap-2 text-sm font-semibold transition-all">
+                            Request DAP Build
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
                     </div>
                 </div>
                 <!-- Webviews -->
-                <div class="glass rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group relative overflow-hidden h-full flex flex-col">
+                <div
+                    class="glass rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group relative overflow-hidden h-full flex flex-col">
                     <div class="h-48 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Custom Webviews">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            alt="Custom Webviews">
                     </div>
                     <div class="p-10 flex-1 flex flex-col text-center lg:text-left items-center lg:items-start">
                         <h3 class="text-2xl font-bold mb-4">Custom Webviews</h3>
-                        <p class="text-gray-400 text-base mb-6">Stunning React-based UIs integrated into the editor. We build everything from settings panels to visual data editors.</p>
-                        <ul class="text-sm space-y-3 text-gray-500 mt-auto text-left">
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-emerald"></i> Theme Awareness</li>
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-emerald"></i> Bi-directional Comm</li>
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-emerald"></i> State Persistence</li>
+                        <p class="text-gray-400 text-base mb-6">Stunning React-based UIs integrated into the editor. I
+                            build everything from settings panels to visual data editors.</p>
+                        <ul class="text-sm space-y-3 text-gray-500 mt-auto text-left w-full mb-6">
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-emerald"></i> Theme Awareness</li>
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-emerald"></i> Bi-directional Comm</li>
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-emerald"></i> State Persistence</li>
                         </ul>
+                        <a href="contact.html?service=webview"
+                            class="btn-cta-emerald w-full py-3 rounded-2xl flex items-center justify-center gap-2 text-sm font-semibold transition-all">
+                            Design Custom Webview
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
                     </div>
                 </div>
                 <!-- Optimization -->
-                <div class="glass rounded-[2.5rem] border border-white/5 hover:border-accent-rose/30 transition-all group relative overflow-hidden h-full flex flex-col">
+                <div
+                    class="glass rounded-[2.5rem] border border-white/5 hover:border-accent-rose/30 transition-all group relative overflow-hidden h-full flex flex-col">
                     <div class="h-48 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Performance">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            alt="Performance">
                     </div>
                     <div class="p-10 flex-1 flex flex-col text-center lg:text-left items-center lg:items-start">
                         <h3 class="text-2xl font-bold mb-4">Performance</h3>
-                        <p class="text-gray-400 text-base mb-6">Auditing and optimizing existing extensions. We identify bottlenecks and implement efficient event handling.</p>
-                        <ul class="text-sm space-y-3 text-gray-500 mt-auto text-left">
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-rose"></i> Memory Leak Audits</li>
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-rose"></i> Main Thread Hygiene</li>
-                            <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-accent-rose"></i> Lazy Loading Path</li>
+                        <p class="text-gray-400 text-base mb-6">Auditing and optimizing existing extensions. I identify
+                            bottlenecks and implement efficient event handling.</p>
+                        <ul class="text-sm space-y-3 text-gray-500 mt-auto text-left w-full mb-6">
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-rose"></i> Memory Leak Audits</li>
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-rose"></i> Main Thread Hygiene</li>
+                            <li class="flex items-center gap-3"><i data-lucide="check"
+                                    class="w-4 h-4 text-accent-rose"></i> Lazy Loading Path</li>
                         </ul>
+                        <a href="contact.html?service=perf"
+                            class="btn-cta-rose w-full py-3 rounded-2xl flex items-center justify-center gap-2 text-sm font-semibold transition-all">
+                            Schedule Performance
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -233,37 +317,52 @@
                 <div class="grid lg:grid-cols-2 gap-16 items-center">
                     <div class="space-y-12">
                         <div>
-                            <h2 class="text-4xl sm:text-5xl font-black mb-6">TECHNICAL <span class="text-accent-cyan">SPECIFICATIONS</span></h2>
-                            <p class="text-gray-400 leading-relaxed">Our development stack is curated for the specific constraints of the VSCode host process.</p>
+                            <h2 class="text-4xl sm:text-5xl font-black mb-6">TECHNICAL <span
+                                    class="text-accent-cyan">SPECIFICATIONS</span></h2>
+                            <p class="text-gray-400 leading-relaxed">My development stack is curated for the specific
+                                constraints of the VSCode host process.</p>
                         </div>
                         <div class="space-y-6">
                             <div class="flex items-start gap-6 group">
-                                <div class="w-16 h-16 rounded-2xl glass border border-white/10 flex items-center justify-center text-accent-cyan group-hover:bg-accent-cyan group-hover:text-white transition-all shrink-0"><i data-lucide="terminal" class="w-8 h-8"></i></div>
+                                <div
+                                    class="w-16 h-16 rounded-2xl glass border border-white/10 flex items-center justify-center text-accent-cyan group-hover:bg-accent-cyan group-hover:text-white transition-all shrink-0">
+                                    <i data-lucide="terminal" class="w-8 h-8"></i></div>
                                 <div>
                                     <h4 class="text-xl font-bold mb-2">TypeScript Excellence</h4>
-                                    <p class="text-gray-400 text-sm">We utilize strict type-checking and advanced design patterns to ensure enterprise-grade reliability.</p>
+                                    <p class="text-gray-400 text-sm">I utilize strict type-checking and advanced design
+                                        patterns to ensure enterprise-grade reliability.</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-6 group">
-                                <div class="w-16 h-16 rounded-2xl glass border border-white/10 flex items-center justify-center text-accent-violet group-hover:bg-accent-violet group-hover:text-white transition-all shrink-0"><i data-lucide="command" class="w-8 h-8"></i></div>
+                                <div
+                                    class="w-16 h-16 rounded-2xl glass border border-white/10 flex items-center justify-center text-accent-violet group-hover:bg-accent-violet group-hover:text-white transition-all shrink-0">
+                                    <i data-lucide="command" class="w-8 h-8"></i></div>
                                 <div>
                                     <h4 class="text-xl font-bold mb-2">Node.js Runtimes</h4>
-                                    <p class="text-gray-400 text-sm">Optimized backend logic using the native Node.js environment provided by the Electron-based host.</p>
+                                    <p class="text-gray-400 text-sm">Optimized backend logic using the native Node.js
+                                        environment provided by the Electron-based host.</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-6 group">
-                                <div class="w-16 h-16 rounded-2xl glass border border-white/10 flex items-center justify-center text-accent-emerald group-hover:bg-accent-emerald group-hover:text-white transition-all shrink-0"><i data-lucide="box" class="w-8 h-8"></i></div>
+                                <div
+                                    class="w-16 h-16 rounded-2xl glass border border-white/10 flex items-center justify-center text-accent-emerald group-hover:bg-accent-emerald group-hover:text-white transition-all shrink-0">
+                                    <i data-lucide="box" class="w-8 h-8"></i></div>
                                 <div>
                                     <h4 class="text-xl font-bold mb-2">VSIX Packaging</h4>
-                                    <p class="text-gray-400 text-sm">Efficient bundling and minification strategies to keep your extension footprint as small as possible.</p>
+                                    <p class="text-gray-400 text-sm">Efficient bundling and minification strategies to
+                                        keep your extension footprint as small as possible.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="relative">
                         <div class="glass rounded-[3rem] border border-white/5 p-4 overflow-hidden group">
-                             <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800" class="rounded-[2.5rem] grayscale group-hover:grayscale-0 transition-all duration-700" alt="Spec">
-                             <div class="absolute -inset-10 bg-accent-cyan/10 rounded-full blur-[100px] -z-10 group-hover:opacity-100 transition-opacity opacity-50"></div>
+                            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800"
+                                class="rounded-[2.5rem] grayscale group-hover:grayscale-0 transition-all duration-700"
+                                alt="Spec">
+                            <div
+                                class="absolute -inset-10 bg-accent-cyan/10 rounded-full blur-[100px] -z-10 group-hover:opacity-100 transition-opacity opacity-50">
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -273,109 +372,146 @@
         <!-- Section 4: Lifecycle Integration (Replaced) -->
         <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                 <h2 class="text-3xl font-black uppercase tracking-[0.2em] text-accent-emerald/50">Engagement Lifecycle</h2>
+                <h2 class="text-3xl font-black uppercase tracking-[0.2em] text-accent-emerald/50">Engagement Lifecycle
+                </h2>
             </div>
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-                 <div class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
-                     <div class="text-accent-emerald font-black text-xl mb-2">01</div>
-                     <div class="text-xs uppercase font-bold text-gray-500">Discovery</div>
-                 </div>
-                 <div class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
-                     <div class="text-accent-emerald font-black text-xl mb-2">02</div>
-                     <div class="text-xs uppercase font-bold text-gray-500">Architecture</div>
-                 </div>
-                 <div class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
-                     <div class="text-accent-emerald font-black text-xl mb-2">03</div>
-                     <div class="text-xs uppercase font-bold text-gray-500">Development</div>
-                 </div>
-                 <div class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
-                     <div class="text-accent-emerald font-black text-xl mb-2">04</div>
-                     <div class="text-xs uppercase font-bold text-gray-500">QA Phase</div>
-                 </div>
-                 <div class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
-                     <div class="text-accent-emerald font-black text-xl mb-2">05</div>
-                     <div class="text-xs uppercase font-bold text-gray-500">Deployment</div>
-                 </div>
-                 <div class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
-                     <div class="text-accent-emerald font-black text-xl mb-2">06</div>
-                     <div class="text-xs uppercase font-bold text-gray-500">Evolution</div>
-                 </div>
+                <div
+                    class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
+                    <div class="text-accent-emerald font-black text-xl mb-2">01</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">Discovery</div>
+                </div>
+                <div
+                    class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
+                    <div class="text-accent-emerald font-black text-xl mb-2">02</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">Architecture</div>
+                </div>
+                <div
+                    class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
+                    <div class="text-accent-emerald font-black text-xl mb-2">03</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">Development</div>
+                </div>
+                <div
+                    class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
+                    <div class="text-accent-emerald font-black text-xl mb-2">04</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">QA Phase</div>
+                </div>
+                <div
+                    class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
+                    <div class="text-accent-emerald font-black text-xl mb-2">05</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">Deployment</div>
+                </div>
+                <div
+                    class="glass p-8 rounded-3xl border border-white/5 text-center group hover:bg-accent-emerald/10 transition-all">
+                    <div class="text-accent-emerald font-black text-xl mb-2">06</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">Evolution</div>
+                </div>
             </div>
         </section>
 
-            <!-- Section: Market Influence (3x3 Text Grid) -->
-            <div class="space-y-16 pt-32 pb-32">
-                <div class="text-center">
-                    <span class="inline-block px-4 py-1 rounded-full bg-accent-emerald/10 text-accent-emerald text-xs font-bold uppercase tracking-widest mb-6">Business Impact</span>
-                    <h2 class="text-3xl sm:text-5xl font-black mb-4">MARKET <span class="text-accent-emerald">INFLUENCE</span></h2>
-                    <div class="w-24 h-1 bg-accent-emerald mx-auto rounded-full"></div>
+        <!-- Section: Market Influence (3x3 Text Grid) -->
+        <div class="space-y-16 pt-32 pb-32">
+            <div class="text-center">
+                <span
+                    class="inline-block px-4 py-1 rounded-full bg-accent-emerald/10 text-accent-emerald text-xs font-bold uppercase tracking-widest mb-6">Business
+                    Impact</span>
+                <h2 class="text-3xl sm:text-5xl font-black mb-4">MARKET <span
+                        class="text-accent-emerald">INFLUENCE</span></h2>
+                <div class="w-24 h-1 bg-accent-emerald mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="trending-up" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Productivity Gains</h3>
+                    <p class="text-gray-400">Client teams report an average 40% increase in development velocity within
+                        the first quarter.</p>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="trending-up" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">Productivity Gains</h3>
-                        <p class="text-gray-400">Average teams report a 40% increase in development velocity within the first quarter.</p>
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="dollar-sign" class="w-6 h-6"></i>
                     </div>
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="dollar-sign" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">Cost Reduction</h3>
-                        <p class="text-gray-400">Streamlined workflows reduce operational overhead and developer onboarding time by 60%.</p>
+                    <h3 class="text-2xl font-bold mb-4">Cost Reduction</h3>
+                    <p class="text-gray-400">Streamlined workflows reduce operational overhead and developer onboarding
+                        time by 60%.</p>
+                </div>
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="users" class="w-6 h-6"></i>
                     </div>
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="users" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">User Retention</h3>
-                        <p class="text-gray-400">High-fidelity tools lead to a 25% increase in developer satisfaction and ecosystem loyalty.</p>
+                    <h3 class="text-2xl font-bold mb-4">User Retention</h3>
+                    <p class="text-gray-400">High-fidelity tools lead to a 25% increase in developer satisfaction and
+                        ecosystem loyalty.</p>
+                </div>
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
                     </div>
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="shield-check" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">Risk Mitigation</h3>
-                        <p class="text-gray-400">Automated security audits and hardended architectures minimize production vulnerabilities.</p>
+                    <h3 class="text-2xl font-bold mb-4">Risk Mitigation</h3>
+                    <p class="text-gray-400">Automated security audits and hardended architectures minimize production
+                        vulnerabilities.</p>
+                </div>
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="globe" class="w-6 h-6"></i>
                     </div>
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="globe" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">Global Scaling</h3>
-                        <p class="text-gray-400">Enterprise solutions designed to handle thousands of concurrent users across distributed networks.</p>
+                    <h3 class="text-2xl font-bold mb-4">Global Scaling</h3>
+                    <p class="text-gray-400">Enterprise solutions designed to handle thousands of concurrent users
+                        across distributed networks.</p>
+                </div>
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="cpu" class="w-6 h-6"></i>
                     </div>
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="cpu" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">Modern Tech Stack</h3>
-                        <p class="text-gray-400">Leveraging the latest VSCode APIs and LSP features to keep your tooling ahead of the curve.</p>
+                    <h3 class="text-2xl font-bold mb-4">Modern Tech Stack</h3>
+                    <p class="text-gray-400">Leveraging the latest VSCode APIs and LSP features to keep your tooling
+                        ahead of the curve.</p>
+                </div>
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="activity" class="w-6 h-6"></i>
                     </div>
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="activity" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">System Uptime</h3>
-                        <p class="text-gray-400">99.9% availability for mission-critical extension infrastructure and cloud-based services.</p>
+                    <h3 class="text-2xl font-bold mb-4">System Uptime</h3>
+                    <p class="text-gray-400">99.9% availability for mission-critical extension infrastructure and
+                        cloud-based services.</p>
+                </div>
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="zap" class="w-6 h-6"></i>
                     </div>
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="zap" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">Rapid Iteration</h3>
-                        <p class="text-gray-400">Accelerated development cycles through automated CI/CD and deployment pipelines.</p>
+                    <h3 class="text-2xl font-bold mb-4">Rapid Iteration</h3>
+                    <p class="text-gray-400">Accelerated development cycles through automated CI/CD and deployment
+                        pipelines.</p>
+                </div>
+                <div
+                    class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
+                    <div
+                        class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="award" class="w-6 h-6"></i>
                     </div>
-                    <div class="glass p-10 rounded-[2.5rem] border border-white/5 hover:border-accent-emerald/30 transition-all group align-left">
-                        <div class="w-12 h-12 bg-accent-emerald/10 rounded-xl flex items-center justify-center text-accent-emerald mb-6 group-hover:scale-110 transition-transform">
-                            <i data-lucide="award" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">Market Leadership</h3>
-                        <p class="text-gray-400">Establish your brand as a leader in the developer tools marketplace with elite-grade extensions.</p>
-                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Market Leadership</h3>
+                    <p class="text-gray-400">Establish your brand as a leader in the developer tools marketplace with
+                        elite-grade extensions.</p>
                 </div>
             </div>
+        </div>
         </section>
 
     </main>
@@ -390,7 +526,7 @@
                     <div>
                         <a href="index.html" class="flex items-center justify-start gap-3 mb-6 group">
                             <div
-                                class="w-12 h-12 rounded-xl bg-gradient-to-br from-accent-cyan to-accent-violet flex items-center justify-center shadow-lg shadow-accent-cyan/20 group-hover:rotate-12 transition-transform duration-500">
+                                class="w-12 h-12 rounded-xl btn-brand-gradient flex items-center justify-center shadow-lg shadow-accent-cyan/20 group-hover:rotate-12 transition-transform duration-500">
                                 <i data-lucide="code-2" class="w-7 h-7 text-white"></i>
                             </div>
                             <span class="font-bold text-2xl tracking-tight">VSCode<span
@@ -495,7 +631,7 @@
                                 <i data-lucide="mail" class="w-5 h-5"></i>
                             </div>
                             <div class="text-left">
-                                <div class="text-xs text-gray-500 uppercase font-bold">Email Us</div>
+                                <div class="text-xs text-gray-500 uppercase font-bold">Email Me</div>
                                 <div class="text-gray-300 group-hover:text-accent-emerald transition-colors">
                                     hello@vscodedev.com</div>
                             </div>
@@ -532,12 +668,13 @@
     </footer>
 
     <!-- Back to Top Button -->
-    <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center text-white opacity-0 translate-y-10 transition-all duration-300 z-[100] hover:bg-accent-cyan hover:border-accent-cyan group">
+    <button id="backToTop"
+        class="fixed bottom-8 right-8 w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center text-white opacity-0 translate-y-10 transition-all duration-300 z-[100] hover:bg-accent-cyan hover:border-accent-cyan group">
         <i data-lucide="arrow-up" class="w-6 h-6 group-hover:-translate-y-1 transition-transform"></i>
     </button>
 
     <!-- Scripts -->
     <script src="main.js"></script>
 </body>
-</html>
 
+</html>

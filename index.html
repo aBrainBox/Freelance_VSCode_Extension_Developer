@@ -10,7 +10,7 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
         rel="stylesheet">
 
     <!-- Icons -->
@@ -30,6 +30,17 @@
                         'accent-violet': '#8b5cf6',
                         'accent-emerald': '#10b981',
                         'accent-rose': '#f43f5e',
+                    },
+                    fontWeight: {
+                        thin: '100',
+                        extralight: '200',
+                        light: '300',
+                        normal: '400',
+                        medium: '500',
+                        semibold: '600',
+                        bold: '600',
+                        extrabold: '600',
+                        black: '600',
                     }
                 }
             }
@@ -56,7 +67,7 @@
                     <!-- Logo -->
                     <a href="index.html" class="flex-shrink-0 flex items-center gap-3 cursor-pointer group">
                         <div
-                            class="w-12 h-12 rounded-xl bg-gradient-to-br from-accent-cyan to-accent-violet flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-500 shadow-lg shadow-accent-cyan/30">
+                            class="w-12 h-12 rounded-xl btn-brand-gradient flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-500 shadow-lg shadow-accent-cyan/30">
                             <i data-lucide="code-2" class="w-7 h-7 text-white"></i>
                         </div>
                         <span class="font-bold text-2xl tracking-tight text-white">
@@ -65,7 +76,7 @@
                     </a>
 
                     <!-- Desktop Menu -->
-                    <div class="hidden xl:flex items-center space-x-1">
+                    <div class="hidden xl:flex items-center gap-1">
                         <a href="index.html"
                             class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-accent-cyan transition-all">Home</a>
                         <a href="home2.html"
@@ -92,26 +103,26 @@
                         <div class="hidden xl:flex items-center gap-2">
                             <button onclick="toggleDarkMode()" class="p-2 rounded-lg hover:bg-white/5 transition-colors"
                                 aria-label="Toggle Theme">
-                                <i data-lucide="moon" class="w-5 h-5 text-gray-300" id="dark-icon"></i>
+                                <i data-lucide="moon" class="w-5 h-5 text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan" id="dark-icon"></i>
                             </button>
                             <button onclick="toggleRTL()" class="p-2 rounded-lg hover:bg-white/5 transition-colors"
                                 aria-label="Toggle RTL">
-                                <i data-lucide="align-right" class="w-5 h-5 text-gray-300"></i>
+                                <i data-lucide="arrow-right-left" class="w-5 h-5 text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan"></i>
                             </button>
                             <a href="login.html"
-                                class="p-2 rounded-lg hover:bg-white/5 transition-colors text-gray-300 hover:text-accent-cyan"
+                                class="p-2 rounded-lg hover:bg-white/5 transition-colors text-gray-500 dark:text-gray-300 hover:text-accent-cyan dark:hover:text-accent-cyan"
                                 title="Sign In">
                                 <i data-lucide="user" class="w-5 h-5"></i>
                             </a>
                             <a href="dashboard.html"
-                                class="p-2.5 rounded-lg bg-gradient-to-br from-accent-cyan to-accent-violet text-white hover:shadow-lg hover:shadow-accent-cyan/30 transition-all transform hover:-translate-y-0.5"
+                                class="p-2.5 rounded-lg btn-brand-gradient text-white hover:shadow-lg hover:shadow-accent-cyan/30 transition-all transform hover:-translate-y-0.5"
                                 title="Dashboard">
-                                <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+                                <i data-lucide="layout-dashboard" class="w-5 h-5 text-white"></i>
                             </a>
                         </div>
                         <!-- Hamburger: mobile/tablet only -->
                         <button onclick="toggleMobileMenu()"
-                            class="xl:hidden p-2 rounded-lg hover:bg-white/5 transition-colors">
+                             class="xl:hidden p-2 rounded-lg hover:bg-white/5 transition-colors">
                             <i data-lucide="menu" class="w-6 h-6 text-white"></i>
                         </button>
                     </div>
@@ -151,15 +162,15 @@
                         <button onclick="toggleRTL()"
                             class="flex items-center gap-3 flex-1 px-4 py-3 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all"
                             aria-label="Toggle RTL">
-                            <i data-lucide="align-right" class="w-5 h-5 flex-shrink-0"></i>
+                            <i data-lucide="arrow-right-left" class="w-5 h-5 flex-shrink-0"></i>
                             <span>RTL</span>
                         </button>
                     </div>
                     <a href="login.html"
-                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-medium text-accent-cyan border border-accent-cyan/30">Sign
+                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-medium btn-secondary">Sign
                         In</a>
                     <a href="dashboard.html"
-                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-semibold text-white bg-gradient-to-r from-accent-cyan to-accent-violet">Dashboard</a>
+                        class="w-full px-4 py-3 rounded-lg text-center text-sm font-semibold text-white btn-primary">Dashboard</a>
                 </div>
             </div>
         </div>
@@ -177,7 +188,7 @@
                     <div
                         class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-accent-cyan/20 mb-10 animate-float relative z-10">
                         <span class="w-2 h-2 rounded-full bg-accent-emerald status-pulse"></span>
-                        <span class="text-sm font-mono text-accent-cyan">Available for freelance projects</span>
+                        <span class="text-sm font-mono text-accent-cyan">Available for freelance developer projects</span>
                     </div>
 
                     <h1 class="text-4xl sm:text-7xl lg:text-8xl font-black mb-6 leading-tight">
@@ -196,11 +207,11 @@
 
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                         <a href="extensions.html"
-                            class="px-8 py-4 rounded-xl bg-gradient-to-r from-accent-cyan to-accent-violet text-white font-bold text-lg hover:shadow-2xl hover:shadow-accent-cyan/40 transition-all transform hover:-translate-y-1 btn-3d flex items-center gap-2">
+                            class="px-8 py-4 rounded-xl btn-primary text-white font-bold text-lg hover:shadow-2xl hover:shadow-accent-cyan/40 transition-all transform hover:-translate-y-1 btn-3d flex items-center gap-2">
                             <i data-lucide="rocket" class="w-5 h-5"></i> View Extensions
                         </a>
                         <a href="contact.html"
-                            class="px-8 py-4 rounded-xl glass border border-white/20 text-white font-bold text-lg hover:bg-white/10 transition-all flex items-center gap-2 group">
+                            class="px-8 py-4 rounded-xl btn-secondary font-bold text-lg transition-all flex items-center gap-2 group">
                             <i data-lucide="mail" class="w-5 h-5 group-hover:rotate-12 transition-transform"></i> Get In
                             Touch
                         </a>
@@ -245,7 +256,7 @@
                     </a>
                 </div>
 
-                <div class="grid md:grid-cols-3 gap-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
                     <!-- Extension Card 1 -->
                     <div class="tilt-card glass rounded-3xl overflow-hidden border border-white/5 hover:border-accent-cyan/30 transition-all group align-left"
                         onmousemove="tiltCard(event, this)" onmouseleave="resetTilt(this)">
@@ -318,9 +329,9 @@
                 </div>
             </div>
 
-            <!-- Section 1: Our Specialization -->
+            <!-- Section 1: My Specialization -->
             <div class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <h2 class="text-3xl sm:text-5xl font-black mb-4 tracking-tight">Our Specialization</h2>
+                <h2 class="text-3xl sm:text-5xl font-black mb-4 tracking-tight">My Specialization</h2>
                 <div class="w-16 h-1.5 bg-gradient-to-r from-accent-cyan to-accent-violet mx-auto mb-16 rounded-full">
                 </div>
 
@@ -611,9 +622,9 @@
                 </div>
             </div>
 
-            <!-- Section 5: Frequently Asked -->
+            <!-- Section 5: Frequently Asked Questions -->
             <div class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <h2 class="text-3xl sm:text-5xl font-black mb-4 tracking-tight text-center">Frequently Asked</h2>
+                <h2 class="text-3xl sm:text-5xl font-black mb-4 tracking-tight text-center">Frequently Asked Questions</h2>
                 <div class="w-16 h-1.5 bg-gradient-to-r from-accent-cyan to-accent-emerald mx-auto mb-16 rounded-full">
                 </div>
 
@@ -638,7 +649,7 @@
                                 class="w-5 h-5 text-accent-cyan group-hover:rotate-90 transition-transform"></i>
                         </div>
                         <div class="mt-4 text-gray-400 text-sm hidden group-hover:block transition-all">
-                            Yes, we handle the entire process including icon design, description optimization, and CI/CD
+                            Yes, I handle the entire process including icon design, description optimization, and CI/CD
                             pipelines for automated updates.
                         </div>
                     </div>
@@ -650,7 +661,7 @@
                                 class="w-5 h-5 text-accent-cyan group-hover:rotate-90 transition-transform"></i>
                         </div>
                         <div class="mt-4 text-gray-400 text-sm hidden group-hover:block transition-all">
-                            Absolutely. We specialize in connecting extensions with OpenAI, Anthropic, or custom local
+                            Absolutely. I specialize in connecting extensions with OpenAI, Anthropic, or custom local
                             LLMs for intelligent coding features.
                         </div>
                     </div>
@@ -658,27 +669,27 @@
             </div>
 
             <!-- Section 6: Elite Membership -->
-            <div class="py-12 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="relative rounded-[3rem] overflow-hidden group">
+            <div class="py-6 sm:py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="relative rounded-[3rem] overflow-hidden group glass p-8 sm:p-12 border border-white/10 text-center">
                     <div
-                        class="absolute inset-0 bg-gradient-to-r from-accent-cyan via-accent-violet to-accent-rose opacity-20 group-hover:opacity-30 transition-opacity">
+                        class="absolute inset-0 bg-accent-violet/10 dark:bg-accent-violet/20 group-hover:bg-accent-violet/20 dark:group-hover:bg-accent-violet/30 transition-all duration-500 pointer-events-none">
                     </div>
-                    <div class="relative glass p-8 sm:p-16 border border-white/10 text-center">
-                        <h2 class="text-3xl sm:text-5xl font-black mb-6">Stay Ahead of the Curve</h2>
-                        <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-10">Subscribe to our newsletter for
-                            exclusive insights into VSCode API updates, performance tips, and early access to our latest
+                    <div class="relative z-10">
+                        <h2 class="text-3xl sm:text-5xl font-black mb-4">Stay Ahead of the Curve</h2>
+                        <p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto mb-6">Subscribe to my newsletter for
+                            exclusive insights into VSCode API updates, performance tips, and early access to my latest
                             tools.</p>
 
-                        <div class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+                        <div class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
                             <input type="email" placeholder="Enter your email"
                                 class="flex-1 bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:outline-none focus:border-accent-cyan transition-all">
                             <button
-                                class="px-8 py-4 rounded-xl bg-white text-dark-bg font-bold hover:bg-accent-cyan hover:text-white transition-all whitespace-nowrap">Join
+                                class="px-8 py-4 rounded-xl btn-primary text-white font-bold hover:shadow-lg transition-all whitespace-nowrap">Join
                                 Now</button>
                         </div>
 
                         <div
-                            class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-sm text-gray-500">
+                            class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-sm text-gray-500">
                             <span class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> No
                                 spam</span>
                             <span class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> Monthly
@@ -704,7 +715,7 @@
                     <div>
                         <a href="index.html" class="flex items-center justify-start gap-3 mb-6 group">
                             <div
-                                class="w-12 h-12 rounded-xl bg-gradient-to-br from-accent-cyan to-accent-violet flex items-center justify-center shadow-lg shadow-accent-cyan/20 group-hover:rotate-12 transition-transform duration-500">
+                                class="w-12 h-12 rounded-xl btn-brand-gradient flex items-center justify-center shadow-lg shadow-accent-cyan/20 group-hover:rotate-12 transition-transform duration-500">
                                 <i data-lucide="code-2" class="w-7 h-7 text-white"></i>
                             </div>
                             <span class="font-bold text-2xl tracking-tight">VSCode<span
@@ -806,7 +817,7 @@
                                 <i data-lucide="mail" class="w-5 h-5"></i>
                             </div>
                             <div class="text-left">
-                                <div class="text-xs text-gray-500 uppercase font-bold">Email Us</div>
+                                <div class="text-xs text-gray-500 uppercase font-bold">Email Me</div>
                                 <div class="text-gray-300 group-hover:text-accent-emerald transition-colors">
                                     hello@vscodedev.com</div>
                             </div>
