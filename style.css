@@ -393,6 +393,10 @@ strong, b {
     #mobile-menu button {
         text-align: left !important;
     }
+    [dir="rtl"] #mobile-menu a,
+    [dir="rtl"] #mobile-menu button {
+        text-align: right !important;
+    }
 }
 
 /* Trust Logo Hover Contrast Fixes */

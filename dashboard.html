@@ -101,7 +101,20 @@
                         <i data-lucide="settings" class="w-6 h-6"></i> Settings
                     </button>
                 </nav>
-                <div class="mt-auto pt-6 border-t border-white/5">
+                <div class="mt-auto pt-6 border-t border-white/5 space-y-4">
+                    <!-- Theme & RTL Toggles (Mobile/Tablet inside Slider) -->
+                    <div class="flex items-center gap-3">
+                        <button onclick="toggleDarkMode()" class="flex-1 flex items-center justify-center gap-2 py-3.5 rounded-2xl glass border border-white/5 hover:border-accent-cyan/50 text-gray-400 hover:text-accent-cyan transition-all text-sm font-medium" aria-label="Toggle Theme">
+                            <i id="dark-icon" data-lucide="moon" class="w-5 h-5"></i>
+                            <span>Theme</span>
+                        </button>
+                        <button onclick="toggleRTL()" class="flex-1 flex items-center justify-center gap-2 py-3.5 rounded-2xl glass border border-white/5 hover:border-accent-cyan/50 text-gray-400 hover:text-accent-cyan transition-all text-sm font-medium" aria-label="Toggle RTL">
+                            <i data-lucide="arrow-right-left" class="w-5 h-5"></i>
+                            <span>RTL Layout</span>
+                        </button>
+                    </div>
+
+                    <!-- Profile Card -->
                     <div class="flex items-center justify-between p-4 glass rounded-2xl w-full">
                         <div class="flex items-center gap-4">
                             <img src="images/TESTMONAL/testimonial-2.jpg" alt="John Dave" class="w-12 h-12 rounded-full border-2 border-accent-cyan/50">
@@ -118,7 +131,7 @@
             </div>
 
             <!-- Sidebar (Desktop) -->
-            <div class="hidden lg:flex w-64 glass border-r border-white/5 flex-col p-4 no-scrollbar">
+            <div class="hidden lg:flex w-64 glass border-r rtl:border-r-0 rtl:border-l border-white/5 flex-col p-4 no-scrollbar">
                 <a href="index.html" class="flex items-center gap-3 mb-10 px-2 cursor-pointer group">
                     <div
                         class="w-10 h-10 rounded-xl btn-brand-gradient flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-500 shadow-lg shadow-accent-cyan/30">
@@ -149,25 +162,35 @@
                         <i data-lucide="settings" class="w-5 h-5"></i> Settings
                     </button>
                 </nav>
-                <div class="mt-auto pt-4 border-t border-white/5 space-y-4">
-                    <div class="flex items-center justify-between p-2">
-                        <div class="flex items-center gap-3">
-                            <img src="images/TESTMONAL/testimonial-2.jpg" alt="John Dave"
-                                class="w-10 h-10 rounded-full object-cover border-2 border-accent-cyan/50">
-                            <div>
-                                <div class="text-sm font-bold">John Dave</div>
-                                <div class="text-xs text-gray-500">Premium Plan</div>
-                            </div>
-                        </div>
-                        <a href="login.html" class="p-2 rounded-lg text-gray-500 hover:text-accent-rose transition-colors" title="Logout">
-                            <i data-lucide="log-out" class="w-5 h-5"></i>
-                        </a>
-                    </div>
+                <div class="mt-auto pt-4 border-t border-white/5">
+                    <a href="login.html" class="w-full flex items-center justify-center gap-3 px-4 py-3.5 rounded-xl bg-accent-rose/10 text-accent-rose hover:bg-accent-rose hover:text-white transition-all font-bold text-sm tracking-wide" title="Logout">
+                        <i data-lucide="log-out" class="w-5 h-5"></i>
+                        <span>Sign Out</span>
+                    </a>
                 </div>
             </div>
 
             <!-- Dashboard Content -->
-            <div class="flex-1 overflow-y-auto p-8 no-scrollbar relative">
+            <div class="flex-1 overflow-y-auto p-8 lg:pt-28 lg:px-8 no-scrollbar relative">
+                <!-- Top Right Profile & Controls (Desktop Only) -->
+                <div class="hidden lg:flex items-center gap-3 absolute top-8 right-8 rtl:right-auto rtl:left-8 z-30 animate-fade-in">
+                    <!-- Theme Toggle -->
+                    <button onclick="toggleDarkMode()" class="p-2.5 rounded-xl glass border border-white/5 hover:border-accent-cyan/50 text-gray-400 hover:text-accent-cyan transition-all hover:scale-105 active:scale-95 duration-200" aria-label="Toggle Theme">
+                        <i id="dark-icon" data-lucide="moon" class="w-5 h-5"></i>
+                    </button>
+                    <!-- RTL Toggle -->
+                    <button onclick="toggleRTL()" class="p-2.5 rounded-xl glass border border-white/5 hover:border-accent-cyan/50 text-gray-400 hover:text-accent-cyan transition-all hover:scale-105 active:scale-95 duration-200" aria-label="Toggle RTL">
+                        <i data-lucide="arrow-right-left" class="w-5 h-5"></i>
+                    </button>
+                    <!-- Profile Card -->
+                    <div class="flex items-center gap-3 p-1.5 pr-4 rtl:pr-1.5 rtl:pl-4 rounded-xl glass border border-white/5 hover:border-accent-cyan/30 transition-all select-none">
+                        <img src="images/TESTMONAL/testimonial-2.jpg" alt="John Dave" class="w-8 h-8 rounded-lg object-cover border border-accent-cyan/30">
+                        <div class="text-left rtl:text-right">
+                            <div class="text-xs font-bold text-white">John Dave</div>
+                            <div class="text-[9px] text-gray-500 font-medium">Premium</div>
+                        </div>
+                    </div>
+                </div>
 
                 <!-- Section: Overview -->
                 <div id="section-overview" class="dashboard-section active">
@@ -470,7 +493,7 @@
     </section>
 
     <!-- Back to Top Button -->
-    <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center text-white opacity-0 translate-y-10 transition-all duration-300 z-[100] hover:bg-accent-cyan hover:border-accent-cyan group">
+    <button id="backToTop" class="fixed bottom-8 right-8 rtl:right-auto rtl:left-8 w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center text-white opacity-0 translate-y-10 transition-all duration-300 z-[100] hover:bg-accent-cyan hover:border-accent-cyan group">
         <i data-lucide="arrow-up" class="w-6 h-6 group-hover:-translate-y-1 transition-transform"></i>
     </button>
 
